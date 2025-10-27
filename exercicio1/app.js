@@ -58,7 +58,7 @@ app.get("/procurar/:itemProcurado", (req, res) => {
     
     res.send(`
         <body style="font-family: Arial, sans-serif; text-align: center; padding: 20px;">
-            <h2 style="color: blue;">🔍 Buscando o item: ${item}</h2>
+            <h2 style="color: blue;">🔍 Buscando o item importante: ${item}</h2>
             <p>O servidor buscou nos reinos mais distantes e retornou a consulta de:</p>
             <pre>${item}</pre>
         </body>
